@@ -2,7 +2,7 @@
 
 ## Apps I sell
 
-- 📊 **[SessionWatcher](https://sessionwatcher.com/?ref=github.com)**: live limits, usage and costs for 22 AI coding tools (Claude Code, Codex, Cursor, Gemini CLI and more) in the Mac menu bar or the Windows taskbar, with an iPhone and Apple Watch app in beta. 942 paying customers
+- 📊 **[SessionWatcher](https://sessionwatcher.com/?ref=github.com)**: live limits, usage and costs for 22 AI coding tools (Claude Code, Codex, Cursor, GitHub Copilot and more) in the Mac menu bar or the Windows taskbar, with an iPhone and Apple Watch app. 942 paying customers
 - 🐢 **[TurtleBar](https://www.turtlebar.app/?ref=github.com)**: battery time remaining in the Mac menu bar, estimated from watts rather than percent. It tells you whether you will last until 6 pm, shows what is draining the battery, and turns on Low Power Mode by itself
 - ⚓ **[Moorline](https://www.moorline.app/?ref=github.com)**: native Mac customer support app for software founders, on the mailbox you already have. It remembers which customers still need a reply after you investigate, fix, refund or ship
 - 🎨 **[IconWright](https://starck.studio/apps/iconwright?ref=github.com)**: Liquid Glass app icons on the Mac, from a sentence or an old PNG. It makes the .icon file with its light, dark, clear and tinted looks, drawn by the renderer inside Apple's Icon Composer, plus every size Xcode and the web need
